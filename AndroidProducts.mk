@@ -1,2 +1,2 @@
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_m20lte.mk
+    $(LOCAL_DIR)/arrow_m20lte.mk
